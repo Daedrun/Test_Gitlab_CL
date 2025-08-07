@@ -1,0 +1,211 @@
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  1.3  0.2  23436 14456 ?        Ss   15:53   0:15 /sbin/init splash
+root           2  0.0  0.0      0     0 ?        S    15:53   0:00 [kthreadd]
+root           3  0.0  0.0      0     0 ?        S    15:53   0:00 [pool_workqueue_release]
+root           4  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/R-rcu_gp]
+root           5  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/R-sync_wq]
+root           6  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/R-slub_flushwq]
+root           7  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/R-netns]
+root           8  0.0  0.0      0     0 ?        I    15:53   0:00 [kworker/0:0-cgroup_destroy]
+root          10  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/0:0H-events_highpri]
+root          11  0.0  0.0      0     0 ?        I    15:53   0:00 [kworker/u8:0-ipv6_addrconf]
+root          12  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/R-mm_percpu_wq]
+root          13  0.0  0.0      0     0 ?        I    15:53   0:00 [rcu_tasks_kthread]
+root          14  0.0  0.0      0     0 ?        I    15:53   0:00 [rcu_tasks_rude_kthread]
+root          15  0.0  0.0      0     0 ?        I    15:53   0:00 [rcu_tasks_trace_kthread]
+root          16  0.0  0.0      0     0 ?        S    15:53   0:00 [ksoftirqd/0]
+root          17  0.1  0.0      0     0 ?        I    15:53   0:01 [rcu_preempt]
+root          18  0.0  0.0      0     0 ?        S    15:53   0:00 [rcu_exp_par_gp_kthread_worker/0]
+root          19  0.0  0.0      0     0 ?        S    15:53   0:00 [rcu_exp_gp_kthread_worker]
+root          20  0.0  0.0      0     0 ?        S    15:53   0:00 [migration/0]
+root          21  0.0  0.0      0     0 ?        S    15:53   0:00 [idle_inject/0]
+root          22  0.0  0.0      0     0 ?        S    15:53   0:00 [cpuhp/0]
+root          23  0.0  0.0      0     0 ?        S    15:53   0:00 [cpuhp/1]
+root          24  0.0  0.0      0     0 ?        S    15:53   0:00 [idle_inject/1]
+root          25  0.0  0.0      0     0 ?        S    15:53   0:00 [migration/1]
+root          26  0.0  0.0      0     0 ?        S    15:53   0:00 [ksoftirqd/1]
+root          28  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/1:0H-events_highpri]
+root          29  0.0  0.0      0     0 ?        I    15:53   0:00 [kworker/u9:0-events_power_efficient]
+root          31  0.0  0.0      0     0 ?        S    15:53   0:00 [kdevtmpfs]
+root          32  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/R-inet_frag_wq]
+root          33  0.0  0.0      0     0 ?        S    15:53   0:00 [kauditd]
+root          34  0.0  0.0      0     0 ?        S    15:53   0:00 [khungtaskd]
+root          35  0.0  0.0      0     0 ?        S    15:53   0:00 [oom_reaper]
+root          37  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/R-writeback]
+root          39  0.0  0.0      0     0 ?        S    15:53   0:00 [kcompactd0]
+root          40  0.0  0.0      0     0 ?        SN   15:53   0:00 [ksmd]
+root          41  0.0  0.0      0     0 ?        SN   15:53   0:00 [khugepaged]
+root          42  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/R-kintegrityd]
+root          43  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/R-kblockd]
+root          44  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/R-blkcg_punt_bio]
+root          45  0.0  0.0      0     0 ?        S    15:53   0:00 [irq/9-acpi]
+root          47  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/R-tpm_dev_wq]
+root          48  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/R-ata_sff]
+root          49  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/R-md]
+root          50  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/R-md_bitmap]
+root          51  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/R-edac-poller]
+root          52  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/R-devfreq_wq]
+root          53  0.0  0.0      0     0 ?        S    15:53   0:00 [watchdogd]
+root          54  0.3  0.0      0     0 ?        I    15:53   0:04 [kworker/u10:1-events_power_efficient]
+root          56  0.0  0.0      0     0 ?        S    15:53   0:00 [kswapd0]
+root          57  0.0  0.0      0     0 ?        S    15:53   0:00 [ecryptfs-kthread]
+root          58  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/R-kthrotld]
+root          59  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/R-acpi_thermal_pm]
+root          60  0.1  0.0      0     0 ?        I    15:53   0:01 [kworker/u10:2-events_power_efficient]
+root          61  0.0  0.0      0     0 ?        S    15:53   0:00 [scsi_eh_0]
+root          62  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/R-scsi_tmf_0]
+root          63  0.0  0.0      0     0 ?        S    15:53   0:00 [scsi_eh_1]
+root          64  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/R-scsi_tmf_1]
+root          67  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/R-mld]
+root          69  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/R-ipv6_addrconf]
+root          70  0.0  0.0      0     0 ?        I    15:53   0:00 [kworker/u8:1-ipv6_addrconf]
+root          78  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/R-kstrp]
+root          80  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/u11:0]
+root          81  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/u12:0-ttm]
+root          82  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/u13:0-ttm]
+root          95  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/R-charger_manager]
+root         146  0.0  0.0      0     0 ?        S    15:53   0:00 [scsi_eh_2]
+root         147  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/R-scsi_tmf_2]
+root         203  0.0  0.0      0     0 ?        S    15:53   0:00 [jbd2/sda2-8]
+root         204  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/R-ext4-rsv-conversion]
+root         252  0.0  0.2  50764 17644 ?        S<s  15:53   0:00 /usr/lib/systemd/systemd-journald
+root         334  0.1  0.1  30552  8516 ?        Ss   15:53   0:01 /usr/lib/systemd/systemd-udevd
+systemd+     383  0.0  0.1  17556  7632 ?        Ss   15:53   0:00 /usr/lib/systemd/systemd-oomd
+systemd+     384  0.0  0.2  21580 13016 ?        Ss   15:53   0:00 /usr/lib/systemd/systemd-resolved
+root         437  0.0  0.0      0     0 ?        S    15:53   0:00 [psimon]
+root         526  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/R-iprt-VBoxWQueue]
+root         535  0.0  0.0      0     0 ?        S    15:53   0:00 [irq/18-vmwgfx]
+root         536  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/R-ttm]
+root         567  0.0  0.0      0     0 ?        I<   15:53   0:00 [kworker/R-cryptd]
+systemd+     762  0.0  0.1  91044  7764 ?        Ssl  15:53   0:00 /usr/lib/systemd/systemd-timesyncd
+avahi        840  0.0  0.0   8668  4560 ?        Ss   15:53   0:00 avahi-daemon: running [Autism.local]
+message+     842  0.3  0.1  12060  6952 ?        Ss   15:53   0:03 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+gnome-r+     857  0.0  0.2 439076 16400 ?        Ssl  15:53   0:00 /usr/libexec/gnome-remote-desktop-daemon --system
+polkitd      883  0.0  0.2 400144 12640 ?        Ssl  15:53   0:00 /usr/lib/polkit-1/polkitd --no-debug
+root         891  0.0  0.1 322544  7604 ?        Ssl  15:53   0:00 /usr/libexec/power-profiles-daemon
+root         924  0.0  0.1 322360  8220 ?        Ssl  15:53   0:00 /usr/libexec/accounts-daemon
+root         929  0.0  0.0  18092  2824 ?        Ss   15:53   0:00 /usr/sbin/cron -f -P
+root         933  0.0  0.1 318704  7000 ?        Ssl  15:53   0:00 /usr/libexec/switcheroo-control
+root         948  0.0  0.1  18136  8792 ?        Ss   15:53   0:00 /usr/lib/systemd/systemd-logind
+root         952  0.0  0.2 469600 14596 ?        Ssl  15:53   0:00 /usr/libexec/udisks2/udisksd
+avahi       1008  0.0  0.0   8480  1460 ?        S    15:53   0:00 avahi-daemon: chroot helper
+root        1021  0.0  0.3 346040 19624 ?        Ssl  15:53   0:00 /usr/sbin/NetworkManager --no-daemon
+root        1024  0.0  0.1  17380  6224 ?        Ss   15:53   0:00 /usr/sbin/wpa_supplicant -u -s -O DIR=/run/wpa_supplicant GROUP=netdev
+root        1068  0.0  0.0 364316  2636 ?        Sl   15:53   0:01 /usr/bin/VBoxDRMClient
+root        1073  0.0  0.0 304452  3656 ?        Sl   15:53   0:00 /usr/sbin/VBoxService
+root        1132  0.0  0.2 392092 12864 ?        Ssl  15:53   0:00 /usr/sbin/ModemManager
+syslog      1153  0.0  0.0 222564  5864 ?        Ssl  15:53   0:00 /usr/sbin/rsyslogd -n -iNONE
+root        1475  0.0  0.1  46608 11752 ?        Ss   15:53   0:00 /usr/sbin/cupsd -l
+root        1482  0.0  0.3 120920 23036 ?        Ssl  15:53   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+cups-br+    1491  0.0  0.3 268348 19996 ?        Ssl  15:53   0:00 /usr/sbin/cups-browsed
+root        1494  0.0  0.1 323884  9608 ?        Ssl  15:53   0:00 /usr/sbin/gdm3
+kernoops    1495  0.0  0.0  12744  2240 ?        Ss   15:53   0:00 /usr/sbin/kerneloops --test
+kernoops    1505  0.0  0.0  12744  2220 ?        Ss   15:53   0:00 /usr/sbin/kerneloops
+root        1507  0.0  0.1 251340 10168 ?        Sl   15:53   0:00 gdm-session-worker [pam/gdm-autologin]
+daedrun+    1519  0.2  0.2  21160 12640 ?        Ss   15:53   0:02 /usr/lib/systemd/systemd --user
+daedrun+    1520  0.0  0.0  21460  3688 ?        S    15:53   0:00 (sd-pam)
+daedrun+    1531  0.0  0.2 126080 16420 ?        S<sl 15:53   0:00 /usr/bin/pipewire
+daedrun+    1532  0.0  0.0 106404  5724 ?        Ssl  15:53   0:00 /usr/bin/pipewire -c filter-chain.conf
+daedrun+    1535  0.0  0.3 415960 19200 ?        S<sl 15:53   0:01 /usr/bin/wireplumber
+daedrun+    1536  0.0  0.2 130400 15372 ?        S<sl 15:53   0:00 /usr/bin/pipewire-pulse
+daedrun+    1537  0.0  0.1 399332 11040 ?        Ssl  15:53   0:00 /usr/bin/gnome-keyring-daemon --foreground --components=pkcs11,secrets --control-directory=/run/user/1000/keyring
+daedrun+    1552  0.1  0.1  10776  6512 ?        Ss   15:53   0:01 /usr/bin/dbus-daemon --session --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+rtkit       1570  0.0  0.0  22940  3356 ?        SNsl 15:53   0:00 /usr/libexec/rtkit-daemon
+daedrun+    1573  0.0  0.1 619360  7988 ?        Ssl  15:53   0:00 /usr/libexec/xdg-document-portal
+daedrun+    1586  0.0  0.1 318504  6204 ?        Ssl  15:53   0:00 /usr/libexec/xdg-permission-store
+daedrun+    1589  0.0  0.1 244760  6616 tty2     Ssl+ 15:53   0:00 /usr/libexec/gdm-wayland-session env GNOME_SHELL_SESSION_MODE=ubuntu /usr/bin/gnome-session --session=ubuntu
+daedrun+    1596  0.0  0.2 307328 16736 tty2     Sl+  15:53   0:00 /usr/libexec/gnome-session-binary --session=ubuntu
+root        1619  0.0  0.0   2704  1868 ?        Ss   15:53   0:00 fusermount3 -o rw,nosuid,nodev,fsname=portal,auto_unmount,subtype=portal -- /run/user/1000/doc
+daedrun+    1673  0.0  0.1 162652  6740 ?        Ssl  15:53   0:00 /usr/libexec/gcr-ssh-agent --base-dir /run/user/1000/gcr
+daedrun+    1674  0.0  0.0 100216  5584 ?        Ssl  15:53   0:00 /usr/libexec/gnome-session-ctl --monitor
+daedrun+    1688  0.0  0.1 323388  8356 ?        Ssl  15:53   0:00 /usr/libexec/gvfsd
+daedrun+    1696  0.0  0.1 468780  7284 ?        Sl   15:53   0:00 /usr/libexec/gvfsd-fuse /run/user/1000/gvfs -f
+daedrun+    1698  0.0  0.3 677660 19244 ?        Ssl  15:53   0:00 /usr/libexec/gnome-session-binary --systemd-service --session=ubuntu
+daedrun+    1741 10.1  6.8 4040492 416828 ?      Ssl  15:53   1:53 /usr/bin/gnome-shell
+daedrun+    1744  0.0  0.1 382940  7672 ?        Sl   15:53   0:00 /usr/libexec/at-spi-bus-launcher --launch-immediately
+daedrun+    1755  0.0  0.0   9480  5080 ?        S    15:53   0:00 /usr/bin/dbus-daemon --config-file=/usr/share/defaults/at-spi2/accessibility.conf --nofork --print-address 11 --address=unix:path=/run/user/1000/at-spi/bus
+daedrun+    1801  0.0  0.1 236068  7500 ?        Sl   15:53   0:00 /usr/libexec/at-spi2-registryd --use-gnome-session
+colord      1802  0.0  0.2 329080 15004 ?        Ssl  15:53   0:00 /usr/libexec/colord
+daedrun+    1819  0.0  0.1  39136 11920 ?        Ss   15:53   0:00 /snap/snapd-desktop-integration/315/usr/bin/snapd-desktop-integration
+daedrun+    1848  0.0  0.2 654908 17700 ?        Sl   15:53   0:00 /usr/libexec/gnome-shell-calendar-server
+daedrun+    1874  0.0  1.4 843540 89228 ?        Ssl  15:53   0:00 /usr/libexec/evolution-source-registry
+daedrun+    1892  0.2  0.5 429612 30800 ?        Sl   15:53   0:02 /snap/snapd-desktop-integration/315/usr/bin/snapd-desktop-integration
+root        1910  0.0  0.1 325732  9384 ?        Ssl  15:53   0:00 /usr/libexec/upowerd
+daedrun+    1913  0.0  0.4 2528420 27360 ?       Sl   15:53   0:00 /usr/bin/gjs -m /usr/share/gnome-shell/org.gnome.Shell.Notifications
+daedrun+    1926  0.2  0.2 471644 12632 ?        Ssl  15:53   0:02 /usr/bin/ibus-daemon --panel disable
+daedrun+    1927  0.0  0.1 392680  6876 ?        Ssl  15:53   0:00 /usr/libexec/gsd-a11y-settings
+daedrun+    1928  0.0  0.3 422648 21464 ?        Ssl  15:53   0:00 /usr/libexec/gsd-color
+daedrun+    1931  0.0  0.2 440844 12588 ?        Ssl  15:53   0:00 /usr/libexec/gsd-datetime
+daedrun+    1934  0.0  0.1 468036  8192 ?        Ssl  15:53   0:00 /usr/libexec/gsd-housekeeping
+daedrun+    1936  0.0  0.3 421504 20448 ?        Ssl  15:53   0:00 /usr/libexec/gsd-keyboard
+daedrun+    1938  0.0  0.4 751292 26288 ?        Ssl  15:53   0:00 /usr/libexec/gsd-media-keys
+daedrun+    1940  0.0  0.4 533240 25120 ?        Ssl  15:53   0:00 /usr/libexec/gsd-power
+daedrun+    1941  0.0  0.1 332512 11672 ?        Ssl  15:53   0:00 /usr/libexec/gsd-print-notifications
+daedrun+    1943  0.0  0.1 540244  7164 ?        Ssl  15:53   0:00 /usr/libexec/gsd-rfkill
+daedrun+    1949  0.0  0.1 318444  6444 ?        Ssl  15:53   0:00 /usr/libexec/gsd-screensaver-proxy
+daedrun+    1950  0.0  0.1 552356 11984 ?        Ssl  15:53   0:00 /usr/libexec/gsd-sharing
+daedrun+    1953  0.0  0.1 394980  8696 ?        Ssl  15:53   0:00 /usr/libexec/gsd-smartcard
+daedrun+    1954  0.0  0.1 402800 10172 ?        Ssl  15:53   0:00 /usr/libexec/gsd-sound
+daedrun+    1955  0.0  0.3 496076 21432 ?        Ssl  15:53   0:00 /usr/libexec/gsd-wacom
+daedrun+    1960  0.0  1.8 1075680 111108 ?      Sl   15:53   0:00 /usr/libexec/evolution-data-server/evolution-alarm-notify
+daedrun+    1964  0.0  0.1 305624  7428 ?        Sl   15:53   0:00 /usr/libexec/gsd-disk-utility-notify
+daedrun+    2046  0.4  1.4 265488 88160 ?        S    15:53   0:04 /usr/bin/Xwayland :0 -rootless -noreset -accessx -core -auth /run/user/1000/.mutter-Xwaylandauth.UMVDA3 -listenfd 4 -listenfd 5 -displayfd 6 -initfd 7 -byteswappedclients
+daedrun+    2069  0.0  0.4 555732 24576 ?        Sl   15:53   0:00 /usr/libexec/goa-daemon
+daedrun+    2138  0.1  0.1 545916 11816 ?        Ssl  15:53   0:01 /usr/libexec/gvfs-udisks2-volume-monitor
+daedrun+    2145  0.0  0.4 899812 24716 ?        Ssl  15:53   0:00 /usr/libexec/evolution-calendar-factory
+daedrun+    2151  0.0  0.1 398216  9620 ?        Sl   15:53   0:00 /usr/libexec/goa-identity-service
+daedrun+    2158  0.0  0.2 425120 15324 ?        Sl   15:53   0:00 /usr/libexec/gsd-printer
+daedrun+    2170  0.0  0.1 319536  7624 ?        Sl   15:53   0:00 /usr/libexec/ibus-dconf
+daedrun+    2175  0.9  0.5 431084 30664 ?        Sl   15:53   0:10 /usr/libexec/ibus-extension-gtk3
+daedrun+    2182  0.0  0.1 319312  7460 ?        Sl   15:53   0:00 /usr/libexec/ibus-portal
+daedrun+    2195  0.0  0.5 760672 30580 ?        Ssl  15:54   0:00 /usr/libexec/evolution-addressbook-factory
+daedrun+    2203  0.0  0.1 319616  7024 ?        Ssl  15:54   0:00 /usr/libexec/gvfs-gphoto2-volume-monitor
+daedrun+    2214  0.0  0.1 318656  6664 ?        Ssl  15:54   0:00 /usr/libexec/gvfs-goa-volume-monitor
+daedrun+    2221  0.0  0.1 318648  6640 ?        Ssl  15:54   0:00 /usr/libexec/gvfs-mtp-volume-monitor
+daedrun+    2229  0.0  0.1 398260  8256 ?        Ssl  15:54   0:00 /usr/libexec/gvfs-afc-volume-monitor
+daedrun+    2252  0.0  0.1 245840  7700 ?        Sl   15:54   0:00 /usr/libexec/ibus-engine-simple
+daedrun+    2272  0.0  0.0 230236  5756 ?        Ssl  15:54   0:00 /usr/libexec/dconf-service
+daedrun+    2293  0.0  0.1 245244  6616 ?        Ssl  15:54   0:00 /usr/libexec/gvfsd-metadata
+daedrun+    2294  0.0  0.1 544836  9636 ?        Sl   15:54   0:00 /usr/libexec/gvfsd-trash --spawner :1.19 /org/gtk/gvfs/exec_spaw/0
+daedrun+    2342  0.0  0.4 745480 25948 ?        SNsl 15:54   0:00 /usr/libexec/tracker-miner-fs-3
+daedrun+    2367  0.0  1.3 633596 81204 ?        Ssl  15:54   0:00 /usr/libexec/gsd-xsettings
+daedrun+    2371  0.0  0.4 2536520 27368 ?       Sl   15:54   0:00 /usr/bin/gjs -m /usr/share/gnome-shell/org.gnome.ScreenSaver
+daedrun+    2385  0.0  0.2 841744 15088 ?        Ssl  15:54   0:00 /usr/libexec/xdg-desktop-portal
+daedrun+    2402  0.0  1.4 1020972 88284 ?       Ssl  15:54   0:01 /usr/libexec/xdg-desktop-portal-gnome
+daedrun+    2435  0.0  0.4 276664 25712 ?        Sl   15:54   0:00 /usr/libexec/ibus-x11
+daedrun+    2437  0.0  0.4 427360 27072 ?        Ssl  15:54   0:00 /usr/libexec/xdg-desktop-portal-gtk
+daedrun+    2450  0.0  0.0  28160  1380 ?        S    15:54   0:00 /usr/bin/VBoxClient --clipboard
+daedrun+    2453  0.0  0.0 226968  4272 ?        Sl   15:54   0:00 /usr/bin/VBoxClient --clipboard
+daedrun+    2457  0.1  1.9 1289856 118584 ?      Sl   15:54   0:01 /usr/libexec/mutter-x11-frames
+daedrun+    2476  0.0  0.0  28160  1380 ?        S    15:54   0:00 /usr/bin/VBoxClient --vmsvga-session
+daedrun+    2478  0.0  0.0 160264  2204 ?        Sl   15:54   0:00 /usr/bin/VBoxClient --vmsvga-session
+daedrun+    2525  0.2  1.0 2815524 62480 ?       Sl   15:54   0:02 gjs /usr/share/gnome-shell/extensions/ding@rastersoft.com/app/ding.js -E -P /usr/share/gnome-shell/extensions/ding@rastersoft.com/app
+daedrun+    2566  0.7  0.9 708972 58060 ?        Ssl  15:54   0:07 /usr/libexec/gnome-terminal-server
+root        2598  0.0  0.0      0     0 ?        I<   15:54   0:00 [kworker/u13:2]
+root        2621  0.0  0.0      0     0 ?        I<   15:54   0:00 [kworker/u12:1-ttm]
+daedrun+    2667  0.0  0.5 504608 32936 ?        Sl   15:54   0:00 /usr/bin/update-notifier
+daedrun+    3015  0.0  0.0  20116  5616 pts/1    Ss   15:58   0:00 bash
+root        3029  0.0  0.0      0     0 ?        I    15:59   0:00 [kworker/1:2-events]
+root        3078  0.0  0.0      0     0 ?        I    15:59   0:00 [kworker/u9:1-flush-8:0]
+root        3216  0.5  0.0      0     0 ?        I    15:59   0:04 [kworker/u10:5-events_unbound]
+root        3253  0.0  0.0      0     0 ?        I    15:59   0:00 [kworker/0:2-events]
+root        3254  3.2  0.6 1996668 41436 ?       Ssl  15:59   0:25 /usr/lib/snapd/snapd
+root        3617  0.0  0.0      0     0 ?        I    15:59   0:00 [kworker/u9:2-events_unbound]
+daedrun+    3639 66.1 31.3 6344020 1900680 ?     Sl   15:59   8:25 /snap/pycharm-community/500/bin/pycharm
+daedrun+    4359  0.0  0.0   3512  1796 ?        S    16:00   0:00 /snap/pycharm-community/500/bin/fsnotifier
+root        5025  0.0  0.0      0     0 ?        I<   16:02   0:00 [kworker/0:2H-kblockd]
+root        5156  0.0  0.0      0     0 ?        S    16:02   0:00 [psimon]
+root        5163  0.6  0.7 601464 42952 ?        Ssl  16:02   0:04 /usr/libexec/fwupd/fwupd
+root        5208  0.0  0.0      0     0 ?        I<   16:02   0:00 [kworker/1:2H-kblockd]
+root        5315  0.0  0.0      0     0 ?        I    16:05   0:00 [kworker/1:0]
+daedrun+    5440  0.0  1.7 486852 105536 ?       S    16:07   0:00 /snap/pycharm-community/500/jbr/lib/jcef_helper --type=zygote --no-zygote-sandbox --disable-in-process-stack-traces --force-device-scale-factor=1.0 --locales-dir-path=/snap/pycharm-community/500/jbr/lib/locales --log-severity=disable --resources-dir-path=/snap/pycharm-community/500/jbr/lib --lang=en-US --user-data-dir=/home/daedrun46/.cache/JetBrains/PyCharmCE2025.1/jcef_cache --log-file=/home/daedrun46/.cache/JetBrains/PyCharmCE2025.1/log/jcef_3639.log
+daedrun+    5441  0.0  1.7 486948 105324 ?       S    16:07   0:00 /snap/pycharm-community/500/jbr/lib/jcef_helper --type=zygote --disable-in-process-stack-traces --force-device-scale-factor=1.0 --locales-dir-path=/snap/pycharm-community/500/jbr/lib/locales --log-severity=disable --resources-dir-path=/snap/pycharm-community/500/jbr/lib --lang=en-US --user-data-dir=/home/daedrun46/.cache/JetBrains/PyCharmCE2025.1/jcef_cache --log-file=/home/daedrun46/.cache/JetBrains/PyCharmCE2025.1/log/jcef_3639.log
+daedrun+    5447  0.0  0.3 486972 22632 ?        S    16:07   0:00 /snap/pycharm-community/500/jbr/lib/jcef_helper --type=zygote --disable-in-process-stack-traces --force-device-scale-factor=1.0 --locales-dir-path=/snap/pycharm-community/500/jbr/lib/locales --log-severity=disable --resources-dir-path=/snap/pycharm-community/500/jbr/lib --lang=en-US --user-data-dir=/home/daedrun46/.cache/JetBrains/PyCharmCE2025.1/jcef_cache --log-file=/home/daedrun46/.cache/JetBrains/PyCharmCE2025.1/log/jcef_3639.log
+root        5476  0.0  0.0      0     0 ?        I    16:07   0:00 [kworker/u9:3-flush-8:0]
+daedrun+    5487  0.2  1.4 1185552 86208 ?       Sl   16:07   0:00 /snap/pycharm-community/500/jbr/lib/jcef_helper --type=gpu-process --locales-dir-path=/snap/pycharm-community/500/jbr/lib/locales --log-severity=disable --resources-dir-path=/snap/pycharm-community/500/jbr/lib --lang=en-US --user-data-dir=/home/daedrun46/.cache/JetBrains/PyCharmCE2025.1/jcef_cache --gpu-preferences=WAAAAAAAAAAgAAAEAAAAAAAAAAAAAAAAAABgAAAAAAA4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAGAAAAAAAAAAYAAAAAAAAAAgAAAAAAAAACAAAAAAAAAAIAAAAAAAAAA== --disable-in-process-stack-traces --log-file=/home/daedrun46/.cache/JetBrains/PyCharmCE2025.1/log/jcef_3639.log --shared-files --field-trial-handle=0,i,17593101856705183989,12775328093298562728,262144 --disable-features=SpareRendererForSitePerProcess --variations-seed-version
+root        5574  0.0  0.0      0     0 ?        I    16:08   0:00 [kworker/0:1-cgroup_destroy]
+daedrun+    5581  0.1  2.0 929972 125436 ?       Sl   16:08   0:00 /snap/pycharm-community/500/jbr/lib/jcef_helper --type=utility --utility-sub-type=network.mojom.NetworkService --lang=ru --service-sandbox-type=none --locales-dir-path=/snap/pycharm-community/500/jbr/lib/locales --log-severity=disable --resources-dir-path=/snap/pycharm-community/500/jbr/lib --lang=en-US --user-data-dir=/home/daedrun46/.cache/JetBrains/PyCharmCE2025.1/jcef_cache --disable-in-process-stack-traces --log-file=/home/daedrun46/.cache/JetBrains/PyCharmCE2025.1/log/jcef_3639.log --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,17593101856705183989,12775328093298562728,262144 --disable-features=SpareRendererForSitePerProcess --variations-seed-version
+daedrun+    5622  0.0  0.7 782528 47940 ?        Sl   16:08   0:00 /snap/pycharm-community/500/jbr/lib/jcef_helper --type=utility --utility-sub-type=storage.mojom.StorageService --lang=ru --service-sandbox-type=utility --locales-dir-path=/snap/pycharm-community/500/jbr/lib/locales --log-severity=disable --resources-dir-path=/snap/pycharm-community/500/jbr/lib --lang=en-US --user-data-dir=/home/daedrun46/.cache/JetBrains/PyCharmCE2025.1/jcef_cache --disable-in-process-stack-traces --log-file=/home/daedrun46/.cache/JetBrains/PyCharmCE2025.1/log/jcef_3639.log --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,17593101856705183989,12775328093298562728,262144 --disable-features=SpareRendererForSitePerProcess --variations-seed-version
+daedrun+    5628  0.7  2.0 49844508 123252 ?     Sl   16:08   0:01 /snap/pycharm-community/500/jbr/lib/jcef_helper --type=renderer --locales-dir-path=/snap/pycharm-community/500/jbr/lib/locales --log-severity=disable --resources-dir-path=/snap/pycharm-community/500/jbr/lib --user-data-dir=/home/daedrun46/.cache/JetBrains/PyCharmCE2025.1/jcef_cache --disable-in-process-stack-traces --autoplay-policy=no-user-gesture-required --force-device-scale-factor=1.0 --log-file=/home/daedrun46/.cache/JetBrains/PyCharmCE2025.1/log/jcef_3639.log --lang=ru --num-raster-threads=1 --renderer-client-id=6 --time-ticks-at-unix-epoch=-1754225587899098 --launch-time-ticks=940307174 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=0,i,17593101856705183989,12775328093298562728,262144 --disable-features=SpareRendererForSitePerProcess --variations-seed-version
+root        5781  0.2  0.0      0     0 ?        I    16:12   0:00 [kworker/u10:0-flush-8:0]
+daedrun+    5782  0.0  0.0  22352  4632 pts/1    R+   16:12   0:00 ps aux
