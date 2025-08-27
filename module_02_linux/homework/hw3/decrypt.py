@@ -38,7 +38,31 @@ import sys
 
 
 def decrypt(encryption: str) -> str:
-    ...
+    """
+            Take crypt text и and return decrypt
+            :result: storage of right chars
+            """
+    result = []
+    i = 0
+    length = len(encryption)
+
+    while i < length:
+        if encryption[i] == '.':
+            # Check next
+            if i + 1 < length and encryption[i + 1] == '.':
+                # if we see 2 point, program delete them and char before
+                if result:
+                    result.pop()
+                i += 2
+            else:
+                # if we see 1 point, program delete it
+                i += 1
+        else:
+            # Add regular char
+            result.append(encryption[i])
+            i += 1
+
+    return ''.join(result)
 
 
 if __name__ == '__main__':

@@ -25,15 +25,35 @@ hello wo
 /home/user/module_2/docs/simple.txt 12
 hello world!
 """
-
-from flask import Flask
+import os
+from flask import Flask, abort, Response
 
 app = Flask(__name__)
 
 
 @app.route("/head_file/<int:size>/<path:relative_path>")
-def head_file(size: int, relative_path: str):
-    ...
+def head_file(size, relative_path):
+    try:
+        abs_path = os.path.abspath(relative_path)
+
+        # Check if the path exists
+        if not os.path.isfile(abs_path):
+            abort(404, description=f"File not found: {relative_path}")
+
+        # Open the file with UTF-8 encoding and read exactly size characters
+        with open(abs_path, 'r', encoding='utf-8') as file:
+            text = file.read(size)
+
+        result_size = len(text)
+        # The absolute path is displayed in bold with <b> tags
+        response_text = f"<b>{abs_path}</b> {result_size}<br>{text}"
+
+        # Return the response with Content-Type set to text/html and UTF-8 charset
+        return Response(response_text, content_type='text/html; charset=utf-8')
+
+    except Exception as e:
+        # Return HTTP 500 with error description in case of exceptions
+        abort(500, description=str(e))
 
 
 if __name__ == "__main__":
