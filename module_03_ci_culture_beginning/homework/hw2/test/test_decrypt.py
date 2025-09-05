@@ -1,7 +1,6 @@
 import unittest
 from module_03_ci_culture_beginning.homework.hw2.decrypt import decrypt
 
-
 class TestDecrypt(unittest.TestCase):
     def test_some_case(self):
         cases = {

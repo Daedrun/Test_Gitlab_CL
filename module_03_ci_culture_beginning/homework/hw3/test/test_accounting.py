@@ -2,6 +2,7 @@ import unittest
 from module_03_ci_culture_beginning.homework.hw3.accounting import app, storage
 
 
+
 class TestFinanceApp(unittest.TestCase):
 
     @classmethod

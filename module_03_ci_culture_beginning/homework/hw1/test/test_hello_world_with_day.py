@@ -2,7 +2,6 @@ import unittest
 from freezegun import freeze_time
 from module_03_ci_culture_beginning.homework.hw1.hello_word_with_day import app
 
-
 class TestHelloWorldWithDay(unittest.TestCase):
     def setUp(self):
         app.config['TESTING'] = True
