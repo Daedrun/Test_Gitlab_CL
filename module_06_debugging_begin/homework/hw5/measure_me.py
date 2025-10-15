@@ -8,10 +8,11 @@
 """
 import logging
 import random
+import time
 from typing import List
 
 logger = logging.getLogger(__name__)
-
+logging.basicConfig(level="DEBUG", format="%(asctime)s - %(message)s", handlers=[logging.StreamHandler()])
 
 def get_data_line(sz: int) -> List[int]:
     try:
@@ -23,6 +24,7 @@ def get_data_line(sz: int) -> List[int]:
 
 def measure_me(nums: List[int]) -> List[List[int]]:
     logger.debug("Enter measure_me")
+    start_time = time.time()
     results = []
     nums.sort()
 
@@ -53,14 +55,27 @@ def measure_me(nums: List[int]) -> List[List[int]]:
                     logger.debug(f"Decrement right (left, right) = {left, right}")
 
                     right -= 1
+    end_time = time.time()
 
-    logger.debug("Leave measure_me")
+    execution_time = end_time - start_time
+    logger.debug(f"Leave measure_me")
 
     return results
 
 
 if __name__ == "__main__":
+    total_time = 0
     logging.basicConfig(level="DEBUG")
     for it in range(15):
         data_line = get_data_line(10 ** 3)
+        start_time = time.time()
         measure_me(data_line)
+        end_time = time.time()
+
+        execution_time = end_time - start_time
+        total_time += execution_time
+
+        logger.info(f"Run {it + 1} execution time: {execution_time:.4f} seconds")
+
+    average_time = total_time / 15
+    logger.info(f"Average execution time for 15 runs: {average_time:.4f} seconds")
