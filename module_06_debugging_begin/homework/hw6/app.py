@@ -6,7 +6,7 @@
 список всех доступных страниц на сайте с возможностью перехода на них.
 """
 
-from flask import Flask
+from flask import Flask, url_for, render_template_string
 
 app = Flask(__name__)
 
@@ -30,6 +30,23 @@ def cat_page(cat_id: int):
 def index():
     return 'Главная страница'
 
+@app.errorhandler(404)
+def page_not_found(e):
+    links = []
+    for rule in app.url_map.iter_rules():
+
+        if "GET" in rule.methods and len(rule.arguments) == 0:
+            url = url_for(rule.endpoint)
+            links.append(f'<li><a href="{url}">{url}</a></li>')
+
+    html = f"""
+    <h1>Страница не найдена (404)</h1>
+    <p>Вот список доступных страниц:</p>
+    <ul>
+        {''.join(links)}
+    </ul>
+    """ #открыл для себя такой метод передачи почти прямого html кода. Это прикольно. Буду почаще так тыкаться
+    return render_template_string(html), 404
 
 if __name__ == '__main__':
     app.run(debug=True)
