@@ -1,0 +1,28 @@
+<--""
+   Level WARNING
+   |
+   o   "calc_logger"
+   |   Level DEBUG
+   |   Propagate OFF
+   |   Handler Stream <_io.TextIOWrapper name='<stdout>' mode='w' encoding='utf-8'>
+   |     Level DEBUG
+   |     Formatter fmt='%(levelname)s | %(name)s | %(asctime)s | %(lineno)d | %(message)s' datefmt=None
+   |   Handler TimedRotatingFile '/home/Daedrun46/python_advanced/module_07_logging_part_2/homework/hw6_logging_tree/utils.log' when='S' interval=10 backupCount=2
+   |     Level INFO
+   |     Formatter fmt='%(levelname)s | %(name)s | %(asctime)s | %(lineno)d | %(message)s' datefmt=None
+   |   Handler <LevelFileHandler /home/Daedrun46/python_advanced/module_07_logging_part_2/homework/hw6_logging_tree/info.log (INFO)>
+   |     Level INFO
+   |     Formatter fmt='%(levelname)s | %(name)s | %(asctime)s | %(lineno)d | %(message)s' datefmt=None
+   |   Handler <LevelFileHandler /home/Daedrun46/python_advanced/module_07_logging_part_2/homework/hw6_logging_tree/warning.log (WARNING)>
+   |     Level WARNING
+   |     Formatter fmt='%(levelname)s | %(name)s | %(asctime)s | %(lineno)d | %(message)s' datefmt=None
+   |   Handler <LevelFileHandler /home/Daedrun46/python_advanced/module_07_logging_part_2/homework/hw6_logging_tree/error.log (ERROR)>
+   |     Level ERROR
+   |     Formatter fmt='%(levelname)s | %(name)s | %(asctime)s | %(lineno)d | %(message)s' datefmt=None
+   |
+   o   "logic_logger"
+       Level DEBUG
+       Propagate OFF
+       Handler Stream <_io.TextIOWrapper name='<stdout>' mode='w' encoding='utf-8'>
+         Level DEBUG
+         Formatter fmt='%(levelname)s | %(name)s | %(asctime)s | %(lineno)d | %(message)s' datefmt=None
