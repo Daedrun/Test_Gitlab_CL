@@ -2,9 +2,17 @@ from typing import Union, List
 
 Number = Union[int, float, complex]
 
+def find_insert_position(A: List[Number], X: Number) -> int:
+    left, right = 0, len(A)
 
-def find_insert_position(array: List[Number], number: Number) -> int:
-    ...
+    while left < right:
+        mid = (left + right) // 2
+        if A[mid] < X:
+            left = mid + 1
+        else:
+            right = mid
+
+    return left
 
 
 if __name__ == '__main__':
