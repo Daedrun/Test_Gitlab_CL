@@ -16,24 +16,32 @@ class Philosopher(threading.Thread):
         self.left_fork: threading.Lock = left_fork
         self.right_fork: threading.Lock = right_fork
 
+
+    def __enter__(self):
+        logger.info(f'Philosopher {self.name} start thinking.')
+        time.sleep(random.randint(1, 10))
+        logger.info(f'Philosopher {self.name} is hungry.')
+        return self
+
+    def __exit__(self, exc_type, exc_val, exc_tb):
+        try:
+            self.left_fork.acquire()
+            logger.info(f'Philosopher {self.name} acquired left fork')
+            if self.right_fork.locked():
+                return self
+            try:
+                self.right_fork.acquire()
+                logger.info(f'Philosopher {self.name} acquired right fork')
+                self.dining()
+            finally:
+                self.right_fork.release()
+        finally:
+            self.left_fork.release()
+
     def run(self) -> None:
         while self.running:
-            logger.info(f'Philosopher {self.name} start thinking.')
-            time.sleep(random.randint(1, 10))
-            logger.info(f'Philosopher {self.name} is hungry.')
-            try:
-                self.left_fork.acquire()
-                logger.info(f'Philosopher {self.name} acquired left fork')
-                if self.right_fork.locked():
-                    continue
-                try:
-                    self.right_fork.acquire()
-                    logger.info(f'Philosopher {self.name} acquired right fork')
-                    self.dining()
-                finally:
-                    self.right_fork.release()
-            finally:
-                self.left_fork.release()
+            with self:
+                pass
 
     def dining(self) -> None:
         logger.info(f'Philosopher {self.name} starts eating.')
@@ -49,7 +57,7 @@ def main() -> None:
     ]
     Philosopher.running = True
     for p in philosophers:
-        p.start()
+            p.start()
     time.sleep(200)
     Philosopher.running = False
     logger.info("Now we're finishing.")
