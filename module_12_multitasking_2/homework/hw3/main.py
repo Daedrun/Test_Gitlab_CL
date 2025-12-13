@@ -1,11 +1,12 @@
-from threading import Semaphore, Thread
+from threading import Semaphore, Thread, Event
 import time
+import sys
 
 sem: Semaphore = Semaphore()
-
+stop_event: Event = Event()
 
 def fun1():
-    while True:
+    while not stop_event.is_set():
         sem.acquire()
         print(1)
         sem.release()
@@ -13,21 +14,23 @@ def fun1():
 
 
 def fun2():
-    while True:
+    while not stop_event.is_set():
         sem.acquire()
         print(2)
         sem.release()
         time.sleep(0.25)
 
 
-t1: Thread = Thread(target=fun1, daemon=True)
-t2: Thread = Thread(target=fun2, daemon=True)
-
+t1: Thread = Thread(target=fun1)
+t2: Thread = Thread(target=fun2)
 try:
     t1.start()
     t2.start()
-    while True:
+    while not stop_event.is_set():
         time.sleep(1)
-
 except KeyboardInterrupt:
     print('\nReceived keyboard interrupt, quitting threads.')
+    stop_event.set()
+    t1.join()
+    t2.join()
+    exit(1)
