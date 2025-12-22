@@ -44,6 +44,7 @@ def high_load_map():
     input_value = [i for i in range(1, 1000, 100)]
 
     with Pool(processes=cpu_count()) as pool:
+        logger.info(f'cpu core count {cpu_count()}')
         result = pool.map(task, input_value)
 
     end = time.time()
@@ -52,4 +53,5 @@ def high_load_map():
 
 
 if __name__ == '__main__':
-    high_load_map()
+    apply_async()
+    print(task(1000 // 2))
