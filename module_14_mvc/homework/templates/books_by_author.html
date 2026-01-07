@@ -1,10 +1,25 @@
 <!DOCTYPE html>
 <html lang="en">
+{% extends "base.html" %}
 <head>
-    <meta charset="UTF-8">
-    <title>Title</title>
-</head>
-<body>
+    <link rel="stylesheet" type="text/css" href="../static/style.css">
+    <link href='http://fonts.googleapis.com/css?family=Bitter' rel='stylesheet' type='text/css'>
 
-</body>
-</html>
+</head>
+{% block content %}
+<div class="form-style-10">
+    <h1>Books by {{ author }}</h1>
+
+    {% if books %}
+        <ul>
+            {% for book in books %}
+                <li>{{ book.title }}</li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>No books found for this author.</p>
+    {% endif %}
+
+    <a href="/books">← Back to all books</a>
+</div>
+{% endblock %}
