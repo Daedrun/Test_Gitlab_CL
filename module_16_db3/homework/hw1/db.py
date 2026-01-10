@@ -57,8 +57,8 @@ def init_db():
             mov_id INTEGER NOT NULL,
             role VARCHAR(50) NOT NULL,
             PRIMARY KEY (act_id, mov_id),
-            FOREIGN KEY (act_id) REFERENCES actor (act_id),
-            FOREIGN KEY (mov_id) REFERENCES movie (mov_id)
+            FOREIGN KEY (act_id) REFERENCES actor (act_id) ON DELETE CASCADE,
+            FOREIGN KEY (mov_id) REFERENCES movie (mov_id) ON DELETE CASCADE
             
         )
         """)
