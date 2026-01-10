@@ -35,9 +35,23 @@ def third_ex():
         cursor = conn.cursor()
 
         cursor.execute("""
-                SELECT c.full_name
-                FROM customer AS c
-                    LEFT OUTER JOIN "order" AS o
+                SELECT o.order_no, c.full_name, m.full_name
+                FROM "order" AS o
+                    INNER JOIN customer AS c
                         ON o.customer_id = c.customer_id
-                WHERE o.customer_id IS NULL;
+                    INNER JOIN manager AS m
+                        ON o.manager_id = m.manager_id
+                WHERE c.city <> m.city
+                """)
+
+def fourth_ex():
+    with get_connection() as conn:
+        cursor = conn.cursor()
+
+        cursor.execute("""
+                SELECT  o.order_no, c.full_name
+                FROM "order" AS o
+                    INNER JOIN customer AS c
+                        ON o.customer_id = c.customer_id
+                    WHERE o.manager_id IS NULL;
                 """)
