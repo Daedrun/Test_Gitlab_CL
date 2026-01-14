@@ -1,172 +1,92 @@
 {
   "info": {
-    "_postman_id": "7f6824ea-edd3-4e04-a727-c710362f45ff",
-    "name": "hotel-api-hateoas",
-    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
-    "_exporter_id": "7215458"
+    "name": "Books API Collection",
+    "_postman_id": "123e4567-e89b-12d3-a456-426614174000",
+    "description": "Collection for testing Books API CRUD endpoints",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
   },
   "item": [
     {
-      "name": "add-room",
-      "event": [
-        {
-          "listen": "prerequest",
-          "script": {
-            "exec": [
-              "// Сохраняем количество комнат до запроса",
-              "pm.sendRequest(pm.variables.get(\"url\") + '/rooms', (err, res) => {",
-              "    let totalRooms = res.json().rooms.length;",
-              "    pm.environment.set('totalRoomsBeforeRequest', totalRooms);",
-              "});"
-            ],
-            "type": "text/javascript"
-          }
-        },
-        {
-          "listen": "test",
-          "script": {
-            "exec": [
-              "pm.test(\"Status code is 200.\", () => {",
-              "    pm.response.to.have.status(200);",
-              "});",
-              "pm.sendRequest(pm.variables.get(\"url\") + '/rooms', (err, res) => {",
-              "    let totalRooms = res.json().rooms.length;",
-              "    pm.test(\"Request should add new room to the service.\", () => {",
-              "        pm.expect(totalRooms).to.be.eql(pm.environment.get(\"totalRoomsBeforeRequest\") + 1)",
-              "    });",
-              "});"
-            ],
-            "type": "text/javascript"
-          }
-        }
-      ],
-      "request": {
-        "method": "POST",
-        "header": [],
-        "body": {
-          "mode": "raw",
-          "raw": "{\n    \"floor\": 1,\n    \"beds\": 1,\n    \"guestNum\": 2,\n    \"price\": 1000\n}",
-          "options": { "raw": { "language": "json" } }
-        },
-        "url": {
-          "raw": "{{url}}/rooms",
-          "host": ["{{url}}"],
-          "path": ["rooms"]
-        }
-      },
-      "response": []
-    },
-    {
-      "name": "get-rooms",
-      "event": [
-        {
-          "listen": "test",
-          "script": {
-            "exec": [
-              "pm.test(\"Status code is 200\", () => {",
-              "    pm.response.to.have.status(200);",
-              "});",
-              "pm.test(\"Body contains roomId\", () => {",
-              "    pm.expect(pm.response.text()).to.include(\"roomId\");",
-              "});",
-              "",
-              "// Сохраняем ссылку на бронирование комнаты из HATEOAS",
-              "const rooms = pm.response.json().rooms;",
-              "const lastRoom = rooms[rooms.length - 1];",
-              "pm.environment.set(\"roomId\", lastRoom.roomId);",
-              "pm.environment.set(\"bookLink\", lastRoom._links.book);",
-              "pm.environment.set('roomRequest', pm.request);"
-            ],
-            "type": "text/javascript"
-          }
-        }
-      ],
+      "name": "Get all books",
       "request": {
         "method": "GET",
-        "header": [
-          { "key": "Content-Type", "value": "application/json", "type": "text" }
-        ],
+        "header": [],
         "url": {
-          "raw": "{{url}}/rooms?checkIn={{checkInDate}}&checkOut={{checkOutDate}}&guestsNum=2",
-          "host": ["{{url}}"],
-          "path": ["rooms"],
-          "query": [
-            { "key": "checkIn", "value": "{{checkInDate}}" },
-            { "key": "checkOut", "value": "{{checkOutDate}}" },
-            { "key": "guestsNum", "value": "2" }
-          ]
+          "raw": "http://127.0.0.1:5000/api/books/",
+          "protocol": "http",
+          "host": ["127.0.0.1"],
+          "port": "5000",
+          "path": ["api","books"]
         }
-      },
-      "response": []
+      }
     },
     {
-      "name": "booking",
-      "event": [
-        {
-          "listen": "test",
-          "script": {
-            "exec": [
-              "pm.test(\"Status code is 200\", () => {",
-              "    pm.response.to.have.status(200);",
-              "});",
-              "",
-              "// Проверяем доступность комнаты через HATEOAS ссылку",
-              "pm.sendRequest(pm.environment.get('roomRequest'), (err, res) => {",
-              "    pm.test(\"Room resource is still accessible\", () => {",
-              "        pm.expect(res.code).to.be.eq(200);",
-              "    });",
-              "    const responseBody = res.json();",
-              "    const isRoomBooked = responseBody.rooms.filter((room) => room.roomId == pm.environment.get('roomId')).length == 0;",
-              "    pm.test(\"Booked room is not accessible anymore\", () => {",
-              "        pm.expect(isRoomBooked).to.be.true;",
-              "    });",
-              "});",
-              "",
-              "// Используем ссылку на бронирование из HATEOAS вместо жесткого URL",
-              "pm.sendRequest({",
-              "    url: pm.environment.get('bookLink'),",
-              "    method: 'POST',",
-              "    header: {'Content-Type': 'application/json'},",
-              "    body: {",
-              "        mode: 'raw',",
-              "        raw: JSON.stringify({",
-              "            bookingDates: { checkIn: pm.variables.get('checkInDate'), checkOut: pm.variables.get('checkOutDate') },",
-              "            firstName: 'John',",
-              "            lastName: 'Smith',",
-              "            roomId: pm.environment.get('roomId')",
-              "        })",
-              "    }",
-              "}, (err, res) => {",
-              "    pm.test(\"Can't book same room twice\", () => {",
-              "        pm.expect(res.code).to.be.eq(409);",
-              "    });",
-              "});"
-            ],
-            "type": "text/javascript"
-          }
+      "name": "Get book by ID",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:5000/api/books/1",
+          "protocol": "http",
+          "host": ["127.0.0.1"],
+          "port": "5000",
+          "path": ["api","books","1"]
         }
-      ],
+      }
+    },
+    {
+      "name": "Create new book",
       "request": {
         "method": "POST",
         "header": [
-          { "key": "Content-Type", "value": "application/json", "type": "text" }
+          { "key": "Content-Type", "value": "application/json" }
         ],
         "body": {
           "mode": "raw",
-          "raw": "{\n  \"bookingDates\": {\n    \"checkIn\": {{checkInDate}},\n    \"checkOut\": {{checkOutDate}}\n  },\n  \"firstName\": \"John\",\n  \"lastName\": \"Smith\",\n  \"roomId\": {{roomId}}\n}"
+          "raw": "{\n  \"title\": \"Foundation\",\n  \"author_id\": 4\n}"
         },
         "url": {
-          "raw": "{{url}}/bookings",
-          "host": ["{{url}}"],
-          "path": ["bookings"]
+          "raw": "http://127.0.0.1:5000/api/books/",
+          "protocol": "http",
+          "host": ["127.0.0.1"],
+          "port": "5000",
+          "path": ["api","books"]
         }
-      },
-      "response": []
+      }
+    },
+    {
+      "name": "Update book",
+      "request": {
+        "method": "PUT",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"title\": \"Foundation and Empire\",\n  \"author_id\": 4\n}"
+        },
+        "url": {
+          "raw": "http://127.0.0.1:5000/api/books/4",
+          "protocol": "http",
+          "host": ["127.0.0.1"],
+          "port": "5000",
+          "path": ["api","books","4"]
+        }
+      }
+    },
+    {
+      "name": "Delete book",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:5000/api/books/4",
+          "protocol": "http",
+          "host": ["127.0.0.1"],
+          "port": "5000",
+          "path": ["api","books","4"]
+        }
+      }
     }
-  ],
-  "variable": [
-    { "key": "url", "value": "http://localhost:5000" },
-    { "key": "checkInDate", "value": "20210308" },
-    { "key": "checkOutDate", "value": "20210311" }
   ]
 }
