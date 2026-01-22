@@ -60,7 +60,7 @@ class ReceivingBook(Base):
 
     @hybrid_property
     def count_date_with_book(self):
-        end_date = self.date_of_return or datetime.now()
+        end_date = self.date_of_return or date.today()
         return (end_date - self.date_of_issue).days
 
 
@@ -112,7 +112,7 @@ def issue_book():
     record = ReceivingBook(
         book_id=data['book_id'],
         student_id=data['student_id'],
-        date_of_issue=datetime.now().date()
+        date_of_issue=date.today()
     )
 
     book.count -= 1
@@ -135,7 +135,7 @@ def return_book():
     if not record:
         return jsonify({"error": "No such issue record"}), 400
 
-    record.date_of_return = datetime.now()
+    record.date_of_return = date.today()
     book = session.query(Book).get(data['book_id'])
     book.count += 1
 
