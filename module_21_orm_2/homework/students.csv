@@ -1,0 +1,4 @@
+name;surname;phone;email;average_score;scholarship
+Ivan;Ivanov;+79991234567;ivan@test.ru;4.5;true
+Petr;Petrov;+79997654321;petr@test.ru;3.8;false
+Anna;Smirnova;+79990001122;anna@test.ru;4.9;true
