@@ -6,7 +6,7 @@ from email.mime.multipart import MIMEMultipart
 from config import SMTP_HOST, SMTP_PORT, SMTP_PASSWORD, SMTP_USER
 
 
-def send_email(order_id: str, receiver: str, filename: str):
+def send_email(order_id: str, receiver : str, filename: str):
     """
     Отправляет пользователю `receiver` письмо по заказу `order_id` с приложенным файлом `filename`
 
@@ -31,6 +31,19 @@ def send_email(order_id: str, receiver: str, filename: str):
             f'attachment; filename={filename}'
         )
         email.attach(part)
+        text = email.as_string()
+
+        server.sendmail(SMTP_USER, receiver, text)
+
+def subscribe_email( receiver : str):
+    with smtplib.SMTP(SMTP_HOST, SMTP_PORT) as server:
+        server.starttls()
+        server.login(SMTP_USER, SMTP_PASSWORD)
+
+        email = MIMEMultipart()
+        email['Subject'] = f'Доброе утро :)'
+        email['From'] = SMTP_USER
+        email['To'] = receiver
         text = email.as_string()
 
         server.sendmail(SMTP_USER, receiver, text)
