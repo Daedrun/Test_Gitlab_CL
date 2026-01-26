@@ -9,7 +9,9 @@
 
 # https://yandex.ru/support/mail/mail-clients/others.html
 
-SMTP_USER = "ПОЧТА ОТПРАВИТЕЛЯ"
+SMTP_USER = "daedrun-46@yandex.ru"
 SMTP_HOST = "smtp.yandex.com"
-SMTP_PASSWORD = "ПАРОЛЬ ОТ ПОЧТЫ ОТПРАВИТЕЛЯ / СПЕЦИАЛЬНЫЙ ТОКЕН ПРИЛОЖЕНИЯ"
+SMTP_PASSWORD = "ccvxkhdpsrnlbgah"
 SMTP_PORT = 587
+#Lutic123
+#ccvxkhdpsrnlbgah
