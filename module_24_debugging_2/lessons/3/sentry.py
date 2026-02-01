@@ -5,7 +5,7 @@ import logging
 
 
 sentry_sdk.init(
-    dsn="your-dsn-of-project",
+    dsn="https://d20e7033cebf78561687ef7e25f86902@o4510800315285504.ingest.de.sentry.io/4510800320135248",
     integrations=[FlaskIntegration()],
 
     # Set traces_sample_rate to 1.0 to capture 100%
