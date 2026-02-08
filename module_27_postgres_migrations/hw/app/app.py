@@ -8,7 +8,7 @@ from sqlalchemy.dialects.postgresql import ARRAY, JSON
 
 app = Flask(__name__)
 
-app.config["SQLALCHEMY_DATABASE_URI"] = "postgresql://admin:admin@db:5432/app_db"
+app.config["SQLALCHEMY_DATABASE_URI"] = "postgresql://admin:admin@db:5432/skillbox_db"
 
 app.config["SQLALCHEMY_TRACK_MODIFICATIONS"] = False
 
@@ -33,9 +33,8 @@ class User(db.Model):
 
     id = db.Column(db.Integer, primary_key=True)
     name = db.Column(db.String(50), nullable=False)
-    surname = db.Column(db.String(50))
-    # has_sale = db.Column(db.Boolean)
-    patronymic = db.Column(db.String(50))
+    surname = db.Column(db.String(50), nullable=False)
+    patronymic = db.Column(db.String(50), nullable=False)
     address = db.Column(JSON)
     coffee_id = db.Column(
         db.Integer,
@@ -88,7 +87,8 @@ def load_users(coffee):
     for user_data in response["users"]:
         user = User(
             name=user_data["firstName"],
-            has_sale=random.choice([True, False]),
+            patronymic=user_data["patronymic"],
+            surname=user_data["surname"],
             address=user_data["address"],
             coffee_id=coffee.id
         )
@@ -105,7 +105,8 @@ def add_user():
 
     user = User(
         name=data["name"],
-        has_sale=data.get("has_sale", False),
+        surname=data.get("surname"),
+        patronymic=data.get("patronymic"),
         address=data.get("address"),
         coffee_id=coffee.id
     )
@@ -127,6 +128,24 @@ def unique_reviews():
     )
 
     return jsonify([row.review for row in result])
+
+@app.route("/coffee/search")
+def search_coffee():
+    query = request.args.get("q")
+    if not query:
+        return jsonify({"error": "Query parameter 'q' is required"}), 400
+    results = Coffee.query.filter(Coffee.title.ilike(f"%{query}%")).all()
+
+    return jsonify([
+        {
+            "id": coffee.id,
+            "title": coffee.title,
+            "category": coffee.category,
+            "description": coffee.description
+        }
+        for coffee in results
+    ])
+
 
 @app.route("/users/by-country")
 def users_by_country():
