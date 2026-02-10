@@ -2,8 +2,8 @@ import pytest
 
 
 @pytest.fixture
-def input_value() -> int:
-    _input = 5
+def input_value():
+    input = 5
     return input
 
 
