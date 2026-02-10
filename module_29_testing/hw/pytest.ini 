@@ -1,0 +1,4 @@
+[pytest]
+markers =
+    parking: mark tests related to parking actions
+    parking: tests related to parking enter/exit
